@@ -1,3 +1,13 @@
+# Note from repo author
+
+I do NOT own anything of this repo. This project has been brought alive by the Université of Marne-La-Vallée.
+The original project website can be found here : https://www-igm.univ-mlv.fr/~boussica/mlv/index.html
+Just thought it was a good idea to put it here, available for everyone.
+
+To sum up, MLV is an old graphic library meant to be used in C.
+
+# Original licence
+
 This file is part of the MLV Library.
 
 Copyright (C) 2010 2011 2012 Adrien Boussicault, Marc Zipstein
